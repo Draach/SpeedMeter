@@ -1,0 +1,23 @@
+## Interface: 16001
+## Title: SpeedMeter
+## Notes: Shows your movement speed on screen: running, swimming, flying and gliding.
+## Notes-esMX: Muestra tu velocidad de movimiento en pantalla: corriendo, nadando, volando y planeando.
+## Notes-esES: Muestra tu velocidad de movimiento en pantalla: corriendo, nadando, volando y planeando.
+## Notes-ptBR: Mostra sua velocidade de movimento na tela: correndo, nadando, voando e planando.
+## Author: Julio
+## Version: 1.0.0
+## IconTexture: Interface\Icons\Ability_Rogue_Sprint
+## SavedVariables: SpeedMeterDB
+
+Locale\Locale.lua
+Locale\enUS.lua
+Locale\esMX.lua
+Locale\ptBR.lua
+Core.lua
+Speed.lua
+Format.lua
+Tooltip.lua
+Display.lua
+Broker.lua
+Options.lua
+Commands.lua

@@ -1,0 +1,12 @@
+{
+  "name": "speedmeter-tools",
+  "private": true,
+  "description": "Development checks for the SpeedMeter addon (not shipped with it).",
+  "scripts": {
+    "check": "node check.js && node smoke.js"
+  },
+  "dependencies": {
+    "fengari": "^0.1.4",
+    "luaparse": "^0.3.1"
+  }
+}
