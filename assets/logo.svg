@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#26303f"/>
+      <stop offset="1" stop-color="#11151c"/>
+    </linearGradient>
+    <linearGradient id="arc" x1="80" y1="0" x2="320" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e5483b"/>
+      <stop offset="0.45" stop-color="#ffd100"/>
+      <stop offset="1" stop-color="#3fd36b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="200" cy="230" r="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffd100" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#ffd100" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="8" y="8" width="384" height="384" rx="72" fill="url(#bg)"/>
+  <rect x="8" y="8" width="384" height="384" rx="72" fill="none" stroke="#c8a24a" stroke-opacity="0.55" stroke-width="6"/>
+  <circle cx="200" cy="230" r="170" fill="url(#glow)"/>
+
+  <!-- gauge track and colored arc (240 degrees, open at the bottom) -->
+  <path d="M 87.4 295 A 130 130 0 1 1 312.6 295" fill="none" stroke="#0b0e13" stroke-width="40" stroke-linecap="round"/>
+  <path d="M 87.4 295 A 130 130 0 1 1 312.6 295" fill="none" stroke="url(#arc)" stroke-width="26" stroke-linecap="round"/>
+
+  <!-- ticks -->
+  <g stroke="#f4f1e8" stroke-width="6" stroke-linecap="round" opacity="0.9">
+    <line x1="113.4" y1="280" x2="129.0" y2="271"/>
+    <line x1="88.0" y1="198" x2="105.3" y2="203"/>
+    <line x1="135" y1="117.4" x2="144" y2="133"/>
+    <line x1="200" y1="88" x2="200" y2="106"/>
+    <line x1="265" y1="117.4" x2="256" y2="133"/>
+    <line x1="312" y1="198" x2="294.7" y2="203"/>
+    <line x1="286.6" y1="280" x2="271" y2="271"/>
+  </g>
+
+  <!-- needle pointing into the fast zone -->
+  <polygon points="286,158 194,221 206,239" fill="#f4f1e8"/>
+  <circle cx="200" cy="230" r="20" fill="#f4f1e8"/>
+  <circle cx="200" cy="230" r="9" fill="#11151c"/>
+
+  <!-- motion streaks -->
+  <g stroke="#ffd100" stroke-width="9" stroke-linecap="round" opacity="0.85">
+    <line x1="40" y1="150" x2="78" y2="150"/>
+    <line x1="28" y1="182" x2="66" y2="182"/>
+    <line x1="44" y1="214" x2="70" y2="214"/>
+  </g>
+
+  <text x="200" y="352" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="46" letter-spacing="4" fill="#ffd100">SPEED</text>
+</svg>
